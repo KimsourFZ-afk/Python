@@ -1,0 +1,33 @@
+h2{
+    color: aqua;
+    font-family: 'Courier New', Courier, monospace;
+}
+.h2{
+    color: aqua;
+    font-family: 'Courier New', Courier, monospace;
+}
+#tabler{
+    width: 80%;
+    text-align: center;
+    border-collapse: collapse;
+}
+#tabler td,th{
+    border: 1px solid black;
+    padding: 3px;
+}
+#tabler th{
+    font-style: italic;
+}
+
+.tabler{
+    width: 80%;
+    text-align: center;
+    border-collapse: collapse;
+}
+.tabler td,th{
+    border: 1px solid black;
+    padding: 3px;
+}
+.tabler th{
+    font-style: italic;
+}
